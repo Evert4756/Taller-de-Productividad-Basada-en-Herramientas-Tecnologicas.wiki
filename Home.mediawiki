@@ -1,0 +1,39 @@
+Welcome to the Taller-de-Productividad-Basada-en-Herramientas-Tecnologicas wiki!
+
+TABLA DE CONTENIDOS
+
+Introducción
+1.1 Descripción general del sistema
+1.2 Alcance del proyecto
+
+Objetivo
+2.1 Objetivo general
+2.2 Objetivos específicos
+
+Requerimientos del Sistema
+3.1 Hardware recomendado
+3.2 Software obligatorio
+3.3 Paquetes y librerías adicionales
+3.4 Requerimientos de base de datos
+3.5 Conexiones externas (API de cámaras, terminales de pago, facturación)
+
+Opciones del Sistema / Menú Principal
+
+Ingreso al Sistema
+
+
+Configuración del Sistema
+
+Manual de Usuario
+8.1 Usuario final
+8.2 Usuario administrador
+
+Contribución al Proyecto
+
+Roadmap / Mejoras Futuras
+
+
+
+
+
+
